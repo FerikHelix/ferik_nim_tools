@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packages": {
+    "uing": {
+      "version": "0.8.2",
+      "vcsRevision": "cc8a559c5307d927ebf32d170bd14004905c599f",
+      "url": "https://github.com/neroist/uing",
+      "downloadMethod": "git",
+      "dependencies": [
+        "nim"
+      ],
+      "checksums": {
+        "sha1": "2dbc32fb61ad5ef6645ffaa7e8ea31bcd1f92772"
+      }
+    },
+    "nimcrypto": {
+      "version": "0.7.3",
+      "vcsRevision": "b3dbc9c4d08e58c5b7bfad6dc7ef2ee52f2f4c08",
+      "url": "https://github.com/cheatfate/nimcrypto",
+      "downloadMethod": "git",
+      "dependencies": [
+        "nim"
+      ],
+      "checksums": {
+        "sha1": "f72b90fe3f4da09efa482de4f8729e7ee4abea2f"
+      }
+    }
+  },
+  "tasks": {}
+}

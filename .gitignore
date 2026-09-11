@@ -1,0 +1,11 @@
+/build/
+/dist/
+/nimcache/
+/nimble.paths
+/.nimble/
+*.exe
+*.pdb
+*.ilk
+*.log
+nim_wifi_toolkit
+tests/test_all
